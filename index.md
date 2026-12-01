@@ -57,7 +57,7 @@ Med-CORDEX uses various communication tools:
 | [CMCC-ESYDA](http://www.cmcc.it/) | [Silvio Gualdi](mailto:silvio.gualdi@cmcc.it) - [Piero Lionello](mailto:marco.chericoni@cmcc.it) |
 | [CNRM](https://cnrm.sedoo.fr/en/homepage/) | [Samuel Somot](mailto:samuel.somot@meteo.fr) - [Florence Sevault](mailto:florence.sevault@meteo.fr) |
 | [ENEA](http://www.enea.it/) | [Alessandro Anav](mailto:alessandro.anav@enea.it) - [Gianmaria Sannino](mailto:gianmaria.sannino@enea.it) |
-| [GUF](http://www.iau.uni-frankfurt.de/) | [Bodo Ahrens](mailto:bodo.ahrens@iau.uni-frankfurt.de) - [Mostafa Hamouda](mailto:hamouda@iau.uni-frankfurt.de)|
+| [GUF](http://www.iau.uni-frankfurt.de/) | [Bodo Ahrens](mailto:bodo.ahrens@iau.uni-frankfurt.de) - [Danny Risto](mailto:risto@iau.uni-frankfurt.de)|
 | [ICTP](http://www.ictp.it/) | [Erika Coppola](mailto:coppolae@ictp.it) - [Graziano Giuliani](mailto:ggiulian@ictp.it) |
 | [IMS](http://ims.gov.il/en) | [Pavel Khain](mailto:pavelkh_il@yahoo.com) - [Leenes Uzan](mailto:uzanl@ims.gov.il) - [Elyakom Vadislavsky](mailto:vadislavskye@ims.gov.il) |
 | [IPSL](http://www.latmos.ipsl.fr/) | [Jan Polcher](mailto:jan.polcher@lmd.ipsl.fr) - [Romain Pennel](mailto:romain.pennel@lmd.ipsl.fr) |
